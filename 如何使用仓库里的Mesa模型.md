@@ -78,7 +78,7 @@ pip install -r requirements.txt
 
 ```bash
 
-solara run./src/demo_01.py
+solara run ./src/demo_01.py
 
 ```
 - 运行后，浏览器会自动打开 `http://localhost:8765`。
@@ -89,7 +89,7 @@ solara run./src/demo_01.py
 
 ```bash
 
-solara run./src/demo_02.py
+solara run ./src/demo_02.py
 
 ```
 
