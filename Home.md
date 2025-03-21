@@ -1,5 +1,5 @@
 Welcome to the Group8 wiki!
-Sure, here is how to run the mesa model in our repo:
+Here is how to run the mesa model in our repo:
 
 ## 1. Install Git and Clone the Repository
 ### Method 1: Directly Download ZIP Archive
