@@ -32,6 +32,7 @@ python -V # or python3 -V
 - **If the version is lower than 3.11**, install it as follows:
 
 ### Method 1: Download the Latest Version from Python Official Website
+
 https://www.python.org/downloads/
 Download the installer for your platform.
 
