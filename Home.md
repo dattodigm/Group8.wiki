@@ -1,6 +1,6 @@
 Welcome to the Group8 wiki!
 Here is how to run the mesa model in our repo:
-
+[Chinese Ver.](https://github.com/EECS4461/Group8/wiki/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8%E4%BB%93%E5%BA%93%E9%87%8C%E7%9A%84Mesa%E6%A8%A1%E5%9E%8B)
 ## 1. Install Git and Clone the Repository
 ### Method 1: Directly Download ZIP Archive
 <img src="https://github.com/user-attachments/assets/adad0f99-6481-4208-b3bb-4173f8b8cdd5" alt="ZIP Archive" width="640px" height="430px">
