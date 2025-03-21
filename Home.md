@@ -93,9 +93,11 @@ Now, you should see the demo running in the browser. Please refer to the impleme
 
 ### Example Model Repository
 
-Group Forked [Mesa Framework Repository](https://github.com/EECS4461/mesa)
+[Example models in Repo](https://github.com/EECS4461/Group8/tree/main/mesa-model)
 
-Group Forked [Advanced Example Model Repository](https://github.com/EECS4461/mesa-examples)
+Team Organization Forked [Mesa Framework Repository](https://github.com/EECS4461/mesa)
+
+Team Organization Forked [Advanced Example Model Repository](https://github.com/EECS4461/mesa-examples)
 
 ---
 
