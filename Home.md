@@ -8,7 +8,7 @@ Here is how to run the mesa model in our repo:
 ### Method 2: Using Git Command Line
 First, you need to install Git to get the repository code. Follow these steps to install:
 
-1. Go to the Git official website and download the Git installer for your operating system.
+1. Go to the [Git official website](https://git-scm.com/) and download the Git installer for your operating system.
 2. After installation, open the command line tool (Windows: CMD/PowerShell; Mac/Linux: Terminal).
 3. Run the following command to clone the repository:
 ```bash
@@ -16,7 +16,7 @@ git clone https://github.com/EECS4461/Group8.git
 ```
 
 ### Method 3: GitHub Desktop Client
-1. Install GitHub Desktop.
+1. Install [GitHub Desktop](https://desktop.github.com/).
 2. Open it and press `[Ctrl] + [Shift] + [O]` to Clone a repo, enter the repository URL: `https://github.com/EECS4461/Group8.git`.
 3. Choose the local path and click Clone.
 
@@ -36,8 +36,8 @@ https://www.python.org/downloads/
 Download the installer for your platform.
 
 ### Method 2: Install Conda to Manage Python Environment (Recommended)
-1. Go to the Anaconda official website to download and install Anaconda (which includes Conda).
-Or install Miniconda (lightweight version).
+1. Go to the [Anaconda official website](https://www.anaconda.com/products/distribution) to download and install Anaconda (which includes Conda).
+Or install [Miniconda](https://docs.conda.io/en/latest/miniconda.html) (lightweight version).
 2. After installation, open the command line tool, create a new Conda environment and activate it:
 ```bash
 conda create --name mesa-env python=3.11
@@ -81,17 +81,20 @@ solara run ./src/demo_01.py
 solara run ./src/demo_02.py
 ```
 
-Now, you should see the demo running in the browser. Please refer to the implementation in the demo and the official Mesa documentation and example models, and follow the two simulation design deployment guides in doc/DEL3: Version 1 and Version 2 to participate in the improvement of the Xiaohongshu model!
+Now, you should see the demo running in the browser. Please refer to the implementation in the demo and the official Mesa documentation and example models, and follow the two simulation design deployment guides in [doc/DEL3](https://github.com/EECS4461/Group8/tree/main/docs/Deliverable3) to participate in the improvement of the Xiaohongshu model!
 
 ## 5. Mesa Official Documentation and Example Models
-Mesa Official Getting Started Documentation
+[Mesa Official Getting Started Documentation](https://mesa.readthedocs.io/latest/tutorials/intro_tutorial.html)
 ### Main Reference Models
-Boids Flockers Model
+[Boids Flockers Model](https://mesa.readthedocs.io/latest/examples/basic/boid_flockers.html)
 
-Epstein Civil Violence Model
+[Epstein Civil Violence Model](https://mesa.readthedocs.io/latest/examples/advanced/epstein_civil_violence.html)
 
 ### Example Model Repository
-Group Forked Example Model Repository
+
+Group Forked [Mesa Framework Repository](https://github.com/EECS4461/mesa)
+
+Group Forked [Advanced Example Model Repository](https://github.com/EECS4461/mesa-examples)
 
 ---
 
